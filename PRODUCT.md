@@ -196,9 +196,9 @@ always show the price before purchase.
 | Source | What they buy | Price (incl. VAT) |
 |---|---|---|
 | **Players** | Chase Pass, Remove ads, paid themed routes, live event tickets, extras | See *Player prices* |
-| **Groups** (companies, parties, adult groups) | Private Group Games | **€4–6 per player**, minimum 10 players, lower per-player price for big groups; building your own route costs extra |
-| **Schools & youth groups** | Yearly school licence, unlimited class trips | **By school size**, e.g. small €199, medium €349, large €499 a year. **One free class trip** first. See *Schools and youth groups* |
-| **Business partners** | Coupon partner, featured partner, sponsored beacon | **Monthly fee** (around €29–99 by package) after the free start |
+| **Groups** (companies, parties, adult groups) | Private Group Games | Sliding, minimum 10 players: **10–19 players €6 each · 20–49 €5 each · 50+ €4 each**. See *Groups and companies* for self-built games and company extras |
+| **Schools & youth groups** | Yearly school licence, unlimited class trips | **By pupils:** up to 250 **€199** · 251–750 **€349** · 751+ **€499** a year. **One free class trip** first. See *Schools and youth groups* |
+| **Business partners** | Basic, Featured or Sponsor package | **Monthly fee** after the free start: **€29 / €59 / €99**. See *Partners* |
 | **Cities & tourism boards** | Official city routes (one-off build fee + yearly upkeep), sponsored free live events, anonymous visitor stats reports | Quoted per city. Some cities get free launch help in exchange for promotion |
 
 **Visitor stats reports** only ever contain anonymous, grouped numbers per area and time (never
@@ -214,12 +214,75 @@ individual players or routes) and need a privacy review (GDPR, DPIA) before the 
 | **Paid themed route** | **€2.99** | Foodie, history, nightlife (18+) etc. Same points as a free route |
 | **Live event ticket** | **€4.99** | Pass holders get early access. Some events are free when a sponsor or city pays |
 | **Gift a route or Pass** | Same price as buying it | Sent to a friend through the in-app inbox |
-| **Streak protection** | small one-off price | Keeps a streak alive on a missed day; Pass holders get some free |
-| **Cosmetics** | small one-off prices | Aero looks, trail colours, beacon effects, map themes, profile frames |
+| **Streak protection** | **€0.99** (3 for **€1.99**) | Keeps a streak alive on a missed day; Pass holders get **2 free a month** |
+| **Cosmetics** | **€0.99–€2.99** | Aero looks, trail colours, beacon effects, map themes, profile frames |
+| **Own private game** (18+ player builds it) | **€19.99 flat** | Up to 20 players; see *Groups and companies* |
 
 **Ads** (from month 7, never during a game or timed run): results screen, optional reward ads (bonus
 cosmetic or Season progress, never points or answers), a small banner on the map browse screen.
 Partner coupons are rewards, not ads: everyone gets them, paying or not.
+
+### Partners
+
+| Package | €/month | What they get |
+|---|---|---|
+| **Basic** | **€29** | Their coupon in every nearby player's wallet + a partner pin (`marker-partner`) on the map |
+| **Featured** | **€59** | Basic + highlighted on results screens and route pages in their area |
+| **Sponsor** | **€99** | Featured + a **sponsored beacon** at their door with a question about their place |
+
+- **Partner dashboard** (web): coupons given, coupons redeemed, and players passing their beacon per
+  month. Anonymous, grouped numbers only, never individual players. This is what keeps partners paying.
+- Coupons for alcohol or 18+ venues are never shown to child profiles or school games.
+
+### Groups and companies
+
+- **Group price** (minimum 10 players): 10–19 players **€6** each, 20–49 **€5** each, 50+ **€4** each.
+- **Own private game** built by an 18+ player in the creator tool: **€19.99 flat**, up to 20 players.
+- **Company extras** (team building, invoiced): **custom route** built by The Chase around their office or
+  event with their own questions (from **€299**), and **company branding** (logo and colours on the game
+  and certificates; price to set).
+
+### Early players (founders)
+
+When money features switch on after the 6 free months, everyone who played in the free period gets:
+- a permanent **Founding Explorer** badge and an exclusive Aero look;
+- **one free month** of Chase Pass (on top of the 7-day trial);
+- a **founder price** of **€2.49/month for life** if they start the Chase Pass within the first month.
+
+### Countries and prices
+
+Same euro prices across the eurozone. Outside it (e.g. UK, US) Apple's and Google's matching local price
+tiers are used, cheaper in lower-income countries. Prices shown include VAT.
+
+### Refunds and EU rules
+
+- **Paid routes and tickets:** at checkout the player ticks "Start now — I understand I lose my 14-day
+  right to cancel once I start" (EU digital content rule). Store refunds follow Apple's and Google's
+  processes.
+- **Chase Pass:** cancel any time in the store; the trial reminds the player before the first charge.
+- **Cancelled live event** (storm, too few players): automatic **full refund**, or the player picks a
+  **free ticket to another event** instead.
+
+### Year-one target (suggested, to confirm)
+
+An example for **month 12** (6 paid months in), with about **5,000 monthly players** across the
+launch cities. Amounts are after VAT and store fees.
+
+| Source | Assumption | €/month |
+|---|---|---|
+| Partners | 30 partners, average €45 | 1,350 |
+| Live events | 1 event, 150 tickets | 525 |
+| Group games | 4 groups of 25 players | 500 |
+| Paid routes | 3% of players buy one | 315 |
+| Company custom routes | 1 per month | 300 |
+| Chase Pass | 2% of players subscribe | 280 |
+| School licences | 10 schools, average €300/year | 250 |
+| Ads | small at this size | 100 |
+| **Total** | | **≈ 3,600** |
+
+**Partners, events and groups bring most of the money at the start.** Player purchases grow with the
+number of players. Suggested goal: **€3,500/month by month 12**, which means signing about 30 partners
+and 10 schools in year one.
 
 ### Prizes
 
@@ -376,12 +439,9 @@ play, email marketing, direct chat between players.
 
 ## Open questions
 
-1. Exact school licence bands (how "small / medium / large" school is defined).
-2. Exact partner packages (what €29 vs €99 gets) and how long a partner contract runs.
-3. Group price details: per-player price by group size, and the surcharge for building your own route.
-4. Streak protection and cosmetic prices.
-5. Player cap per live event, and how far ahead tickets can be bought; refunds if an event is cancelled
-   (e.g. bad weather).
-6. Free roam badges: which milestones (e.g. 25 / 50 / 100% of a city's beacons)?
-7. Business verification: done by you by hand, or by an external service?
-8. Which grants or investors to approach for the free period.
+1. Player cap per live event, and how far ahead tickets can be bought.
+2. Company branding price, and how long a partner contract runs (monthly vs. yearly with discount).
+3. Confirm the year-one target (€3,500/month suggested).
+4. Free roam badges: which milestones (e.g. 25 / 50 / 100% of a city's beacons)?
+5. Business verification: done by you by hand, or by an external service?
+6. Which grants or investors to approach for the free period.

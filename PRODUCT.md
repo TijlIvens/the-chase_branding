@@ -26,8 +26,9 @@ earns coupons for local businesses.
 - **Private group games** bought by **one organiser** for a set number of players (school class,
   company outing, bachelor party). The organiser picks one of your routes **or builds their own**
   (see *Creating games*). The group gets a join code; players join free.
-  Everyone plays **on their own phone**, solo, on a private group leaderboard. **These never count
-  towards the main leaderboard.**
+  Adults (18+) each play **on their own phone**, solo, on a private group leaderboard. **These never
+  count towards the main leaderboard.** Groups with under-18s (school classes, youth groups) play in
+  teams with one adult per team instead (see *Schools and youth groups*).
 
 **Paid never means more points.** A paid route earns exactly the same main-board points as a free
 one. What you pay for is the route itself plus perks: route badges, cosmetics and Season rewards
@@ -182,8 +183,8 @@ always show the price before purchase.
 
 - **First 6 months after launch: free for players.** No ads, no Chase Pass, no paid routes or event
   tickets. The goal is players, partners and reviews.
-- **Groups pay from day one:** Private Group Games are sold to schools, companies and parties at
-  normal prices; they cover running costs during the free period.
+- **Groups pay from day one:** Private Group Games are sold to companies and parties, and yearly
+  licences to schools (after one free class trip); they cover running costs during the free period.
 - **Partners join free** during the same 6 months, then move to a monthly fee.
 - **Funding:** the free period (running costs ~€100–500/month at the start) is to be covered by
   startup grants (e.g. VLAIO in Flanders) or investors.
@@ -195,7 +196,8 @@ always show the price before purchase.
 | Source | What they buy | Price (incl. VAT) |
 |---|---|---|
 | **Players** | Chase Pass, Remove ads, paid themed routes, live event tickets, extras | See *Player prices* |
-| **Groups** (schools, companies, parties) | Private Group Games | **€4–6 per player**, minimum 10 players, lower per-player price for big groups; building your own route costs extra |
+| **Groups** (companies, parties, adult groups) | Private Group Games | **€4–6 per player**, minimum 10 players, lower per-player price for big groups; building your own route costs extra |
+| **Schools & youth groups** | Yearly school licence, unlimited class trips | **By school size**, e.g. small €199, medium €349, large €499 a year. **One free class trip** first. See *Schools and youth groups* |
 | **Business partners** | Coupon partner, featured partner, sponsored beacon | **Monthly fee** (around €29–99 by package) after the free start |
 | **Cities & tourism boards** | Official city routes (one-off build fee + yearly upkeep), sponsored free live events, anonymous visitor stats reports | Quoted per city. Some cities get free launch help in exchange for promotion |
 
@@ -269,6 +271,36 @@ What keeps adults playing on their own:
   only. Never children's names, ages or photos, and never the adult's name.
 - Boards: **per family route**, **per city**, **worldwide**, and a **Monthly Family Cup** with prizes
   from partners (e.g. zoo or museum tickets).
+
+## Schools and youth groups
+
+For primary schools (6–12), secondary schools (12–18), and youth groups such as scouts and youth clubs.
+Students and groups who are all 18+ just play as a normal Private Group Game.
+
+**Always an adult per team (all ages).** The family rule applies to classes too: pupils never play on
+their own phones and never without an adult right there.
+
+- The class splits into **teams of up to 6 pupils**, each with **one adult** (teacher, parent volunteer
+  or guide). The team plays on that adult's phone.
+- **Every team adult has their own quick 18+ account** and joins the class game with the class code, so
+  the school knows exactly which adults are on the trip.
+- Pupils have **no accounts and no profiles**. A team has a team name (checked for bad words); pupils
+  can be added as first names or nicknames for the class results only, deleted after the trip.
+- No ads, no purchases and no partner coupons for alcohol or 18+ partners in a school game. Coupons, if
+  any, are kid-friendly and go to the team adult's wallet.
+- School games are private and never count towards any public leaderboard.
+
+**Teacher tools** (the organising teacher, on their own account):
+- **Live team map:** where each team (its adult's phone) is, only during the game and only for their
+  own class.
+- **Message and recall:** message all teams, set a meeting point, end the game for everyone.
+- **Results and certificates:** class leaderboard, printable certificates, what each team learned.
+- **School-subject routes:** routes tied to subjects (history, languages, geography) with teacher
+  notes. These need extra writing time: start with one per launch city.
+
+**Buying:** the school buys a **yearly licence by school size** (unlimited class trips), invoiced to the
+school outside the app. Every school gets **one free class trip** before buying. Schools are verified
+companies (see *Creating games*).
 
 ## Age check
 
@@ -344,9 +376,7 @@ play, email marketing, direct chat between players.
 
 ## Open questions
 
-1. **School group games:** under-18s can't have accounts, so how do classes play? Options: pupils share
-   teachers'/chaperones' phones in small groups (each adult = one family-style team), or a verified-school
-   exception. Needs a decision before selling to schools.
+1. Exact school licence bands (how "small / medium / large" school is defined).
 2. Exact partner packages (what €29 vs €99 gets) and how long a partner contract runs.
 3. Group price details: per-player price by group size, and the surcharge for building your own route.
 4. Streak protection and cosmetic prices.

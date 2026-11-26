@@ -53,8 +53,8 @@ players and date window, pay, and share the code. Aero's story lines are fixed a
 
 **Rules for player and company games**
 - **Private only.** Never listed publicly, never searchable; joinable only by invite.
-- **Creators must be 18+** (age confirmed at sign-up). Minors can only join games from a **verified
-  company** (e.g. their school) or with a parent's approval.
+- **Creators must be 18+** (age confirmed at sign-up). Under-18s have no account of their own: they
+  only ever play as a **child profile on an adult's phone** (see *Families*).
 - **Automatic checks before a game goes live:** blocked words and offensive content in questions and
   names; locations must be public places (no homes, private property, schools after hours, motorways,
   railway tracks, water edges or construction sites); locations must be reachable on foot; a maximum
@@ -96,7 +96,8 @@ A player should only play with people they know or with a well-known company.
 
 - **Solo only** at launch: one player, one phone, one score. Friends can still race each other's
   times and ghost runs (see *Friends*).
-- **Account required** (Sign in with Apple, Google or email) before playing.
+- **Account required** (Sign in with Apple, Google or email) before playing. **Accounts are 18+ only**
+  (see *Age check*). Under-18s play only as child profiles on an adult's phone (see *Families*).
 - **Online required** throughout a game: no offline mode. If the connection drops, the game pauses with
   a reconnecting screen; the clock keeps running (it is measured server-side).
 - **Steps** are a stat only: steps per game and lifetime steps on the results screen and profile. They
@@ -230,6 +231,51 @@ never cash from The Chase, and never a prize pool paid from entry tickets (gambl
 - Group bookings by schools and companies, partner fees and city contracts are invoiced outside the
   app (e.g. website + Stripe or bank transfer). Check Apple/Google rules for each before launch.
 
+## Adults (18+): solo play
+
+What keeps adults playing on their own:
+
+- **Health app sync:** steps and distance from every game go to Apple Health / Google Fit (only with the
+  player's permission). Steps still never affect score.
+- **Share cards and Year recap:** a shareable results card after each game (time, beacons, steps, city
+  map; never the player's live location or home), and a yearly "Your city year" recap.
+- **Commute and lunch routes:** 10–15 minute routes near work or on the way home, next to the daily
+  rotating beacons.
+- **Night-out routes (18+):** date-night, after-work and pub-quiz style routes that end at a partner bar
+  or restaurant. Marked 18+, age confirmed, with the evening safety warning.
+- **Tone is set per route:** history routes are informative like a good tour guide; nightlife and
+  pop-culture routes are witty and cheeky. Never childish or school-like on adult routes.
+
+## Families: children with an adult
+
+**Children (under 18) only play with an adult present.**
+
+- **Child profiles on the adult's phone.** The adult (18+) account adds up to **5 child profiles**
+  (first name or nickname and age band only, never photos or birthdates). The family plays together on
+  the adult's phone, so the adult is always physically there. Children never get a login, inbox,
+  invites, friends, public profile or their own phone in the game.
+- Before each family game the adult confirms: "I'm with the children and responsible for them."
+- **Family routes:** shorter, daytime only, kid-level questions and fun "did you know" facts. Family
+  routes end before dark. Accessibility labels (step-free, buggy-friendly) are not in v1.
+- **Kid-friendly coupons:** ice cream, toy shops, museums, zoos, family restaurants. Never alcohol,
+  nightlife or 18+ partners while a child profile is playing.
+- **No ads** while a child profile is in the game, and **only the adult can buy**, protected by Face ID /
+  fingerprint / password. Families can play for free; Chase Pass Family is optional.
+- **Family scoring:** the family answers together as one **family team**, with its own family score.
+  Family games never count towards the adult's solo main leaderboard.
+
+**Family leaderboards** (families compete with each other):
+- Shown to others: **family team name** (checked for bad words and personal details) **and home city**
+  only. Never children's names, ages or photos, and never the adult's name.
+- Boards: **per family route**, **per city**, **worldwide**, and a **Monthly Family Cup** with prizes
+  from partners (e.g. zoo or museum tickets).
+
+## Age check
+
+- Birthdate asked at sign-up, plus Apple's and Google's age signals where available. Under 18 → no
+  account; the app explains that children can play in a parent's or guardian's family profile.
+- 18+ night-out routes ask the player to confirm their age again before starting.
+
 ## Cities and progress
 
 - The app detects the player's city and shows **that city's games**: free roam, routes and events.
@@ -266,7 +312,8 @@ never cash from The Chase, and never a prize pool paid from entry tickets (gambl
 ## Launch
 
 - **Platforms:** iOS and Android.
-- **Audience:** everyone, mostly adults (18+). Minimum age stays 13; 18+ routes need a confirmed age.
+- **Audience:** adults (18+) playing solo, plus families: children play only with an adult, as child
+  profiles on the adult's phone.
 - **Cities:** several cities at once: several Belgian cities plus major cities abroad.
 - **Languages:** English, Dutch, French, German, Spanish, Portuguese.
 
@@ -297,11 +344,14 @@ play, email marketing, direct chat between players.
 
 ## Open questions
 
-1. Exact partner packages (what €29 vs €99 gets) and how long a partner contract runs.
-2. Group price details: per-player price by group size, and the surcharge for building your own route.
-3. Streak protection and cosmetic prices.
-4. Player cap per live event, and how far ahead tickets can be bought; refunds if an event is cancelled
+1. **School group games:** under-18s can't have accounts, so how do classes play? Options: pupils share
+   teachers'/chaperones' phones in small groups (each adult = one family-style team), or a verified-school
+   exception. Needs a decision before selling to schools.
+2. Exact partner packages (what €29 vs €99 gets) and how long a partner contract runs.
+3. Group price details: per-player price by group size, and the surcharge for building your own route.
+4. Streak protection and cosmetic prices.
+5. Player cap per live event, and how far ahead tickets can be bought; refunds if an event is cancelled
    (e.g. bad weather).
-5. Free roam badges: which milestones (e.g. 25 / 50 / 100% of a city's beacons)?
-6. Business verification: done by you by hand, or by an external service?
-7. Which grants or investors to approach for the free period.
+6. Free roam badges: which milestones (e.g. 25 / 50 / 100% of a city's beacons)?
+7. Business verification: done by you by hand, or by an external service?
+8. Which grants or investors to approach for the free period.

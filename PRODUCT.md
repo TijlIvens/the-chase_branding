@@ -17,7 +17,7 @@ earns coupons for local businesses.
 | Clock | No | Yes: starts at the first location, stops at the last | Yes |
 | Wrong answer | Try again, no penalty | **+5 s, try again** until correct | **+5 s, try again** until correct |
 | Win condition | Collect every beacon in the city over time (progress, badges) | Fastest total time on the route leaderboard | Fastest total time on the **live** event leaderboard |
-| Main-board points | 25 per beacon, first collection only | Yes (×1 free, ×1.5 paid) | Yes (×1.5) |
+| Main-board points | 25 per beacon, first collection only | Yes (×1, free and paid alike) | Yes (×1.5) |
 | Price | **Free** | Some free (e.g. a starter route per city), some paid | **Paid ticket** |
 | Steps counted | Yes | Yes | Yes |
 
@@ -29,9 +29,13 @@ earns coupons for local businesses.
   Everyone plays **on their own phone**, solo, on a private group leaderboard. **These never count
   towards the main leaderboard.**
 
+**Paid never means more points.** A paid route earns exactly the same main-board points as a free
+one. What you pay for is the route itself plus perks: route badges, cosmetics and Season rewards
+(see *Money*).
+
 **Exclusive prize games** are a fourth, invite-only kind: you invite top and Hall of Fame players
 (via the in-app inbox) to play for big prizes. They have their own leaderboard **and** count towards
-the main leaderboard like a paid game.
+the main leaderboard.
 
 ## Creating games
 
@@ -90,7 +94,8 @@ A player should only play with people they know or with a well-known company.
 
 ## Rules
 
-- **Solo only** at launch: one player, one phone, one score.
+- **Solo only** at launch: one player, one phone, one score. Friends can still race each other's
+  times and ghost runs (see *Friends*).
 - **Account required** (Sign in with Apple, Google or email) before playing.
 - **Online required** throughout a game: no offline mode. If the connection drops, the game pauses with
   a reconnecting screen; the clock keeps running (it is measured server-side).
@@ -112,20 +117,21 @@ Each game also earns **points** for the **main leaderboard**:
 ```
 points = beacons collected × 100 × speed factor × game multiplier
 speed factor    = par time ÷ total time, capped between 0.5 and 2.0
-game multiplier = 1.0 free route · 1.5 paid route · 1.5 live event · 1.5 exclusive prize game
+game multiplier = 1.0 free route · 1.0 paid route · 1.5 live event · 1.5 exclusive prize game
 free roam       = 25 points per beacon, the first time it is collected (no clock, no multiplier)
 ```
 
 - **Par time** is set per route by the route author (expected walking + answering time). Later it can
   be tuned to the median player time.
-- Example: paid 10-beacon route, par 60:00, finished in 45:00.000 →
-  10 × 100 × 1.333 × 1.5 = **2,000 points**. The same run on a free route = 1,333.
+- Example: 10-beacon route, par 60:00, finished in 45:00.000 →
+  10 × 100 × 1.333 × 1.0 = **1,333 points**, whether the route is free or paid.
 - **Best score per route counts.** Replaying a route only adds the difference if you beat your best,
   so farming one route doesn't work. Each live event counts once.
 - Points are calculated from millisecond times. Ties go to whoever reached the total first.
 - **Private group games are excluded.** Free routes, paid routes, live events, exclusive prize games and
   free roam all count.
-- Paid games earn 1.5× points; the app says so on paid routes ("Earns 1.5× points") to recommend them.
+- Paid routes earn the **same** points as free routes, so nobody can buy a better rank. Paid routes
+  are sold on their theme, badges and rewards instead.
 
 **Main leaderboard** views: **worldwide**, **per country**, **per city** (a player's city total
 counts only games played in that city).
@@ -134,12 +140,61 @@ counts only games played in that city).
 earns more points takes the place.
 - **Heads-up:** when another player gets within 10% of a Hall of Fame member's points, the member gets
   an inbox message and push notification: "Someone is catching up on your Hall of Fame spot in
-  Antwerp. Play a game to defend it." It suggests a paid route (1.5× points). Sent at most once a week.
+  Antwerp. Play a game to defend it." It suggests a route the player hasn't beaten yet. Sent at most once a week.
 - Hall of Fame and top main-board players are the pool for **exclusive prize game** invites.
 
 **Invites and messages** go only to the **in-app inbox** (with optional push notifications), never to
 email. Players can turn prize-game invites off in settings. Sign-in email is used for the account
 only (GDPR).
+
+## Coming back (retention)
+
+Collecting every beacon once must not be the end. Four things bring players back:
+
+| | What | Notes |
+|---|---|---|
+| **Rotating beacons** | A changing set of beacons is active each day/week; some locations swap in and out | Rotation costs no new writing. Each location has a **pool of 3–5 questions**, so a revisit gets a different question. Free roam points still count only the first time a beacon is collected; rotated beacons earn Season points and streak progress |
+| **Story seasons** | A new Aero and Mr. Chase chapter every month (or quarter): new scripted lines, a themed route, Season rewards | Free track for everyone, optional paid track (cosmetics only) |
+| **Streaks & challenges** | Daily/weekly streaks and challenges like "collect 3 beacons this week" or "walk 10,000 steps on routes" | Built on walking and beacons, not on new questions. Streaks forgive one missed day per week |
+| **Live events** | A regular (e.g. monthly) city-wide event | Paid ticket, see *Game modes* |
+
+A short daily game (10–15 min, a few nearby rotating beacons) sits next to the longer weekend routes.
+
+## Friends (at launch)
+
+Still solo play (one player, one phone, one score), but players can play **against** friends:
+
+- **Race a friend's time:** challenge a friend to beat your time on the same route. Async, sent
+  through the in-app inbox. Friends only (see *Trusted invites*).
+- **Ghost runs:** while you play a route, a friend's ghost moves along the map showing where they
+  were at that point in **their finished run**. Ghosts are recordings of completed runs only, never
+  anyone's live position, and only friends' ghosts are shown.
+- **Friends leaderboard** on every route.
+
+## Money
+
+**Free to play.** Every game mode's free parts stay complete without paying.
+
+**Ads** (never during a game, and never during a timed run):
+- Results screen, after a game ends.
+- Optional reward ads: the player chooses to watch one for a bonus (e.g. an extra cosmetic or Season
+  progress, never points or answers).
+- A small banner on the map browse screen, hidden while a game is running.
+- Partner coupons are rewards, not ads: everyone gets them, paying or not.
+
+**Ad-free, sold two ways:**
+- **Remove ads**: one-time purchase (around €9.99). Removes all ads, nothing else.
+- **Chase Pass** subscription (around €3.99/month or €29.99/year): no ads, one themed route free per
+  month, early access to live event tickets, the Season paid track, exclusive Aero and map looks,
+  detailed stats (walk heatmap, personal bests), extra partner coupons.
+
+**Other paid items** (none affect score or rank): paid themed routes, live event tickets, private group
+games, cosmetics (Aero looks, walking-trail colours, beacon-collect effects, map themes, profile frames),
+Season paid track, gift a route to a friend, family plan for the Chase Pass, a City Passport of
+completed cities.
+
+**Businesses:** partners give coupons; later they can pay to be a featured partner or sponsor a
+beacon (see *Open questions*).
 
 ## Cities and progress
 
@@ -163,17 +218,22 @@ only (GDPR).
 
 ## Content
 
-- **Now:** the founder writes and checks every route and question per city. AI is used only for
+- **Capacity:** the founder can write and check **fewer than 50 new questions a month**, so content
+  must last: question pools per location, rotating beacons, and new cities launched with one strong
+  free starter route first rather than a full set of beacons.
+- **Now:** the founder writes and checks every route and question per city. AI is used for
   **translation and spell-checking**, and every translation is reviewed before it goes live.
-- **Later:** AI drafts location-based questions from photos and location data for cities worldwide,
-  always checked by a person before publishing.
+- **Soon (needed for several launch cities):** AI drafts location-based questions from photos and
+  location data, always checked by a person before publishing. Checking is much faster than writing.
+- Each location has a pool of **3–5 questions**; the player gets one they haven't answered yet.
 - Every question has: location (lat/lng + radius), category (city / general / pop culture), 1 correct
   and 3 wrong options, and a short "did you know" fact shown after a correct answer.
 
 ## Launch
 
 - **Platforms:** iOS and Android.
-- **Cities:** several Belgian cities plus major cities abroad.
+- **Audience:** everyone, mostly adults (18+). Minimum age stays 13; 18+ routes need a confirmed age.
+- **Cities:** several cities at once: several Belgian cities plus major cities abroad.
 - **Languages:** English, Dutch, French, German, Spanish, Portuguese.
 
 ## Not in v1
@@ -203,9 +263,11 @@ play, email marketing, direct chat between players.
 
 ## Open questions
 
-1. Ticket prices per paid route, live event, and private group game (per player), and whether
+1. Who funds prizes and coupons. Suggested: partners join free for the first 3–6 months, then pay to
+   be featured or sponsor a beacon; big prizes come from partners, not cash from you.
+2. Should live events and prize games keep their 1.5× points, given that live events are paid?
+3. Ticket prices per paid route, live event, and private group game (per player), and whether
    creating your own private game costs more than booking one of yours.
-2. Player cap per live event, and how far ahead tickets can be bought.
-3. Prizes for exclusive prize games: who funds them (you or partners)?
-4. Free roam badges: which milestones (e.g. 25 / 50 / 100% of a city's beacons)?
-5. Business verification: done by you by hand, or by an external service?
+4. Player cap per live event, and how far ahead tickets can be bought.
+5. Free roam badges: which milestones (e.g. 25 / 50 / 100% of a city's beacons)?
+6. Business verification: done by you by hand, or by an external service?

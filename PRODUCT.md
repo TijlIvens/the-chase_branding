@@ -17,7 +17,7 @@ earns coupons for local businesses.
 | Clock | No | Yes: starts at the first location, stops at the last | Yes |
 | Wrong answer | Try again, no penalty | **+5 s, try again** until correct | **+5 s, try again** until correct |
 | Win condition | Collect every beacon in the city over time (progress, badges) | Fastest total time on the route leaderboard | Fastest total time on the **live** event leaderboard |
-| Main-board points | 25 per beacon, first collection only | Yes (×1, free and paid alike) | Yes (×1.5) |
+| Main-board points | 25 per beacon, first collection only | Yes (×1, free and paid alike) | Yes (×1) |
 | Price | **Free** | Some free (e.g. a starter route per city), some paid | **Paid ticket** |
 | Steps counted | Yes | Yes | Yes |
 
@@ -117,7 +117,7 @@ Each game also earns **points** for the **main leaderboard**:
 ```
 points = beacons collected × 100 × speed factor × game multiplier
 speed factor    = par time ÷ total time, capped between 0.5 and 2.0
-game multiplier = 1.0 free route · 1.0 paid route · 1.5 live event · 1.5 exclusive prize game
+game multiplier = 1.0 for every game (free route, paid route, live event, exclusive prize game)
 free roam       = 25 points per beacon, the first time it is collected (no clock, no multiplier)
 ```
 
@@ -173,28 +173,62 @@ Still solo play (one player, one phone, one score), but players can play **again
 
 ## Money
 
-**Free to play.** Every game mode's free parts stay complete without paying.
+**Principles:** free to play and the free game stays complete; paying never buys points, rank or
+answers; never take away something that was free; all prices in **real euros** (no in-game currency);
+always show the price before purchase.
 
-**Ads** (never during a game, and never during a timed run):
-- Results screen, after a game ends.
-- Optional reward ads: the player chooses to watch one for a bonus (e.g. an extra cosmetic or Season
-  progress, never points or answers).
-- A small banner on the map browse screen, hidden while a game is running.
-- Partner coupons are rewards, not ads: everyone gets them, paying or not.
+### Launch timing
 
-**Ad-free, sold two ways:**
-- **Remove ads**: one-time purchase (around €9.99). Removes all ads, nothing else.
-- **Chase Pass** subscription (around €3.99/month or €29.99/year): no ads, one themed route free per
-  month, early access to live event tickets, the Season paid track, exclusive Aero and map looks,
-  detailed stats (walk heatmap, personal bests), extra partner coupons.
+- **First 6 months after launch: free for players.** No ads, no Chase Pass, no paid routes or event
+  tickets. The goal is players, partners and reviews.
+- **Groups pay from day one:** Private Group Games are sold to schools, companies and parties at
+  normal prices; they cover running costs during the free period.
+- **Partners join free** during the same 6 months, then move to a monthly fee.
+- **Funding:** the free period (running costs ~€100–500/month at the start) is to be covered by
+  startup grants (e.g. VLAIO in Flanders) or investors.
+- After 6 months: ads, Chase Pass, paid routes and event tickets switch on. Players get notice in the
+  app beforehand; nothing that was free in free roam or the free starter routes becomes paid.
 
-**Other paid items** (none affect score or rank): paid themed routes, live event tickets, private group
-games, cosmetics (Aero looks, walking-trail colours, beacon-collect effects, map themes, profile frames),
-Season paid track, gift a route to a friend, family plan for the Chase Pass, a City Passport of
-completed cities.
+### Income sources (all four matter in year one)
 
-**Businesses:** partners give coupons; later they can pay to be a featured partner or sponsor a
-beacon (see *Open questions*).
+| Source | What they buy | Price (incl. VAT) |
+|---|---|---|
+| **Players** | Chase Pass, Remove ads, paid themed routes, live event tickets, extras | See *Player prices* |
+| **Groups** (schools, companies, parties) | Private Group Games | **€4–6 per player**, minimum 10 players, lower per-player price for big groups; building your own route costs extra |
+| **Business partners** | Coupon partner, featured partner, sponsored beacon | **Monthly fee** (around €29–99 by package) after the free start |
+| **Cities & tourism boards** | Official city routes (one-off build fee + yearly upkeep), sponsored free live events, anonymous visitor stats reports | Quoted per city. Some cities get free launch help in exchange for promotion |
+
+**Visitor stats reports** only ever contain anonymous, grouped numbers per area and time (never
+individual players or routes) and need a privacy review (GDPR, DPIA) before the first one is sold.
+
+### Player prices
+
+| Item | Price | Notes |
+|---|---|---|
+| **Chase Pass** | **€3.99/month** or **€29.99/year** | **7-day free trial**, with a reminder before the first charge. Includes: no ads, one themed route free per month, early access to event tickets, Season paid track, exclusive Aero and map looks, detailed stats, extra partner coupons, free streak protection |
+| **Chase Pass Family** | **€6.99/month** | Up to 5 people |
+| **Remove ads** | **€9.99 once** | Removes all ads forever, nothing else |
+| **Paid themed route** | **€2.99** | Foodie, history, nightlife (18+) etc. Same points as a free route |
+| **Live event ticket** | **€4.99** | Pass holders get early access. Some events are free when a sponsor or city pays |
+| **Gift a route or Pass** | Same price as buying it | Sent to a friend through the in-app inbox |
+| **Streak protection** | small one-off price | Keeps a streak alive on a missed day; Pass holders get some free |
+| **Cosmetics** | small one-off prices | Aero looks, trail colours, beacon effects, map themes, profile frames |
+
+**Ads** (from month 7, never during a game or timed run): results screen, optional reward ads (bonus
+cosmetic or Season progress, never points or answers), a small banner on the map browse screen.
+Partner coupons are rewards, not ads: everyone gets them, paying or not.
+
+### Prizes
+
+Exclusive prize game prizes come from **partners and sponsors** (products, vouchers, experiences),
+never cash from The Chase, and never a prize pool paid from entry tickets (gambling rules).
+
+### Payments
+
+- Player purchases go through Apple and Google in-app purchases (15% fee in their small-business
+  programmes, 30% above that).
+- Group bookings by schools and companies, partner fees and city contracts are invoiced outside the
+  app (e.g. website + Stripe or bank transfer). Check Apple/Google rules for each before launch.
 
 ## Cities and progress
 
@@ -263,11 +297,11 @@ play, email marketing, direct chat between players.
 
 ## Open questions
 
-1. Who funds prizes and coupons. Suggested: partners join free for the first 3–6 months, then pay to
-   be featured or sponsor a beacon; big prizes come from partners, not cash from you.
-2. Should live events and prize games keep their 1.5× points, given that live events are paid?
-3. Ticket prices per paid route, live event, and private group game (per player), and whether
-   creating your own private game costs more than booking one of yours.
-4. Player cap per live event, and how far ahead tickets can be bought.
+1. Exact partner packages (what €29 vs €99 gets) and how long a partner contract runs.
+2. Group price details: per-player price by group size, and the surcharge for building your own route.
+3. Streak protection and cosmetic prices.
+4. Player cap per live event, and how far ahead tickets can be bought; refunds if an event is cancelled
+   (e.g. bad weather).
 5. Free roam badges: which milestones (e.g. 25 / 50 / 100% of a city's beacons)?
 6. Business verification: done by you by hand, or by an external service?
+7. Which grants or investors to approach for the free period.

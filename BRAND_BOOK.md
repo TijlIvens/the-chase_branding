@@ -2,7 +2,7 @@
 
 > A mobile game that blends storytelling, trivia and city exploration. Players
 > walk their own city, answer location-activated questions and collect Diamond
-> Beacons to help the inventor **Mr. Arthur Chase** and his serpent companion **Aero**
+> Beacons to help the inventor **Mr. Arthur Chase** and his lab-created partner **Aero**
 > repair time, because knowledge lost makes the future worse.
 > The brand is **night-city electric**: chrome and deep navy, lit by a cyan
 > beam on one side and an ultraviolet beam on the other.
@@ -28,20 +28,23 @@ disagree, **the tokens win**.
 
 ### The story
 
-Mr. Arthur Chase is a brilliant inventor. With his mystical serpent companion Aero he sets out
+Mr. Arthur Chase is a brilliant inventor. Aero is his partner and fellow scientist: a highly
+intelligent creature Mr. Chase created in his lab. **Aero is not a serpent**, and never a pet in
+the "dumb animal" sense: Aero is as clever as Mr. Chase. Together they set out
 to change the course of history and save a world on the brink. Their invention, the
 **Cerebrium Project** time machine, misfires: it flings Aero and thousands of **Diamond
-Beacons** into different timelines. Aero lands in the heart of every player's city and talks
+Beacons** into different timelines. Aero lands in the heart of every player's city, in the present, and talks
 telepathically to Mr. Chase, who is stuck in the future, desperately repairing the machine.
-Players hold the key: by touring their city and answering questions they recover the
-beacons, uncover the truth and save their future.
+The Diamond Beacons were sucked into the machine and scattered; players hold the key. By touring
+their city and answering questions they recover the beacons, uncover the truth and save their
+future. In return, Mr. Chase and Aero thank every player with gifts and coupons for helping.
 
 ### Cast
 
 | Character | Role | Look | Signature colours |
 |---|---|---|---|
 | **Mr. Arthur Chase** | Brilliant inventor of the Cerebrium Project, working in the future to fix the time machine. Speaks to the player through Aero | Slicked dark hair, scar over the right brow, black double-breasted coat with brass buttons, chrome pauldrons and blue light strips, triangle insignia on the chest | `inventor-*`, `armor-glow`, `horn-gold`, `chrome`. Icons: `mr-chase` (UI and game), `chase-insignia` |
-| **Aero** | Mr. Chase's mystical serpent companion and **the player's guide**. Lives in the player's city, gives clues through the telepathic bond, cheers them on. An ally, never a villain | Two golden horns swept back, beaked snout, purple eyes, teal head, slate scales, lavender belly, glowing cyan rune lines | `aero-*`, `horn-gold`, `chase-cyan`, `violet-glow` |
+| **Aero** | Mr. Chase's lab-created partner and fellow scientist (**not a serpent**), highly intelligent, and **the player's guide**. Talks telepathically with Mr. Chase across two timelines (Aero in the present, Mr. Chase in the future). Lives in the player's city, gives clues through the telepathic bond, cheers them on. An ally, never a villain | Two golden horns swept back, beaked snout, purple eyes, teal head, slate scales, lavender belly, glowing cyan rune lines | `aero-*`, `horn-gold`, `chase-cyan`, `violet-glow` |
 | **The Player** | Local or tourist exploring their city with a phone and a backpack | Everyday clothes, day-sky light | `day-sky`, `street-rose`, `diamond` family |
 | **Diamond Beacons** | The collectible. Purely in-game: one sits at every question location and is collected when the player answers correctly | Faceted blue diamond floating above a glowing ring | `diamond` family, `chase-cyan` |
 
@@ -60,7 +63,7 @@ Summary only; the full rules (modes, pricing, coupons, launch) are in [`PRODUCT.
 | **Prizes** | **Every** participant, win or lose, gets coupons or discounts at local shops, bars, restaurants and businesses, redeemed by showing the screen | `coupon` (UI and game), `marker-partner`, `gold` family |
 
 Naming in copy: always **Mr. Chase** or **Mr. Arthur Chase** (not "the Agent"), **Aero**
-(not "the Serpent"), **Diamond Beacons** or **beacons** (not crystals or gems), and the
+(not "the Serpent", never called a serpent, snake or dragon), **Diamond Beacons** or **beacons** (not crystals or gems), and the
 **Cerebrium Project** or **the Cerebrium**.
 
 ---
@@ -332,7 +335,7 @@ A wrong answer is a setback, not a failure. Everyone wins something.
 - ✅ "Mr. Chase: 'The Cerebrium is stabilising. Keep going!'"
 - ❌ "Users can collect items by navigating to locations."
 - ❌ "Wrong! You lose." (never shame the player; never imply that losing means no prize)
-- ❌ "Outrun the Serpent." (Aero is an ally)
+- ❌ "Outrun the Serpent." (Aero is an ally, and not a serpent)
 
 ---
 

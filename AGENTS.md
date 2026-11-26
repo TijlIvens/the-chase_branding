@@ -6,7 +6,7 @@ Brand source of truth for **The Chase — Unlock the City**. Read by every codin
 ## The app in 30 seconds
 
 A mobile game blending storytelling, trivia and city exploration. Inventor **Mr. Arthur
-Chase** and his mystical serpent companion **Aero** misfired their time machine, the
+Chase** and his lab-created partner and fellow scientist **Aero** (not a serpent) misfired their time machine, the
 **Cerebrium Project**, scattering Aero and thousands of **Diamond Beacons** across timelines.
 Aero now appears in the heart of each player's city and talks telepathically to Mr. Chase
 in the future.

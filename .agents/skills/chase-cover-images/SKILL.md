@@ -57,7 +57,7 @@ colors rather than recoloring national symbols to the brand palette.
 
 Landmarks take about 75% of visual attention. Keep a small friendly Aero at lower right
 (roughly 15% of the image area or less), with a single small faceted blue Diamond Beacon
-hovering over a thin cyan ring nearby. Aero has a teal beaked head, slate scaled serpent
+hovering over a thin cyan ring nearby. Aero has a teal beaked head, long slate scaled
 body, lavender belly, **two swept-back golden horns**, purple eyes, and cyan rune lines;
 no wings or limbs. Match scale and design across the collection.
 

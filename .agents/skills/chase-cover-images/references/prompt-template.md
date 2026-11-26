@@ -28,7 +28,7 @@ architectural drawing, soft painted shading, natural stone and foliage, atmosphe
 depth, blue-hour sky, gently gold-lit city, deep navy shadows, cyan magic, and violet
 haze. Keep lighting, detail, and character size consistent with the cover collection.
 
-Small friendly Aero at lower right: teal beaked head, slate blue scaled serpent body,
+Small friendly Aero at lower right: teal beaked head, long slate blue scaled body,
 lavender belly, exactly two swept-back golden horns, purple eyes, cyan rune lines,
 smiling closed mouth, no limbs or wings. Roughly 15% image area maximum. One small
 faceted blue Diamond Beacon hovers over a thin cyan ring nearby. Architecture receives
